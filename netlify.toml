@@ -1,3 +1,3 @@
 [build]
-  base = "portfolio vs code"
+  base = "portflio vs code"
   publish = "."
